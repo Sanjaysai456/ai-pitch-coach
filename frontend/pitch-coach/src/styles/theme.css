@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+:root {
+  --color-primary: #0EA5A4;
+  --color-accent: #7C3AED;
+  --color-neutral-dark: #0F172A;
+  --color-neutral-light-bg: #F8FAFC;
+  --color-danger: #EF4444;
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
